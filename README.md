@@ -6,7 +6,7 @@ Site de uma página para um estúdio de treino, estética e bem-estar, feito com
 
 ![Capa do projeto](docs/capa-linkedin.jpg)
 
-**[Ver o site no ar](https://GuilhermeMachado-Dev.github.io/salvia-studio/)** · [Vídeo de demonstração](docs/salvia-studio.mp4)
+**[Ver o site no ar](https://guilhermemachado-dev.github.io/Salvia-Studio/)** · [Vídeo de demonstração](docs/salvia-studio.mp4)
 
 ## O que o site faz
 
